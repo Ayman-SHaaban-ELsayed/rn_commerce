@@ -93,6 +93,12 @@ android {
             keyPassword 'android'
         }
     }
+    externalNativeBuild {
+            cmake {
+                buildStagingDirectory file("F:/tempCmakeForReact")
+            }
+        }
+
     buildTypes {
         debug {
             signingConfig signingConfigs.debug
